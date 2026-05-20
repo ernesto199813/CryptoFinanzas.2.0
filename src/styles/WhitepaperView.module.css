@@ -1,0 +1,340 @@
+.container {
+  padding: 2.5rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  color: #f8fafc;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.titleArea h1 {
+  font-size: 3.25rem;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  background: linear-gradient(135deg, #0052FF 0%, #00c6ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.titleArea p {
+  color: #94a3b8;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.externalLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 82, 255, 0.1);
+  border: 1px solid rgba(0, 82, 255, 0.2);
+  color: #00c6ff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.externalLink:hover {
+  background: rgba(0, 82, 255, 0.2);
+  border-color: #0052FF;
+  box-shadow: 0 4px 20px rgba(0, 82, 255, 0.3);
+  transform: translateY(-2px);
+  color: #fff;
+}
+
+/* Timeline Container Styling */
+.timelineSection {
+  background: linear-gradient(135deg, rgba(0, 82, 255, 0.06) 0%, rgba(18, 19, 23, 0.75) 100%);
+  border: 1px solid rgba(0, 82, 255, 0.15);
+  border-radius: 28px;
+  padding: 3rem;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(16px);
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.rolePill {
+  align-self: flex-start;
+  background: rgba(30, 32, 37, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.65rem 2.25rem;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.timelineTitle {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding-bottom: 1rem;
+}
+
+/* Vertical Timeline Track */
+.timelineContainer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-left: 3rem;
+}
+
+.timelineLine {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 1rem;
+  width: 4px;
+  background: linear-gradient(180deg, #0052FF 0%, #00c6ff 50%, rgba(0, 82, 255, 0.1) 100%);
+  border-radius: 2px;
+}
+
+/* Timeline Item Card */
+.timelineItem {
+  position: relative;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 20px;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 2rem;
+  transition: all 0.3s ease;
+}
+
+.timelineItem:hover {
+  background: rgba(0, 82, 255, 0.03);
+  border-color: rgba(0, 82, 255, 0.2);
+  box-shadow: 0 10px 30px rgba(0, 82, 255, 0.1);
+  transform: translateX(5px);
+}
+
+/* Node indicator on track */
+.timelineNode {
+  position: absolute;
+  left: -2.6rem;
+  top: 2.2rem;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #0052FF;
+  border: 4px solid #0a0b0d;
+  box-shadow: 0 0 15px #0052FF;
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.timelineItem:hover .timelineNode {
+  background: #00c6ff;
+  box-shadow: 0 0 20px #00c6ff;
+}
+
+/* Phase Number Badge */
+.phaseNumber {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(0, 82, 255, 0.2) 0%, rgba(0, 198, 255, 0.2) 100%);
+  border: 1px solid rgba(0, 82, 255, 0.25);
+  color: #00c6ff;
+  font-size: 1.8rem;
+  font-weight: 800;
+  font-family: monospace;
+}
+
+.phaseContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.phaseContent h3 {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+
+.phaseDescription {
+  font-size: 1.05rem;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.milestonesList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+}
+
+.milestonesList li {
+  background: rgba(255, 255, 255, 0.01);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.milestonesList li::before {
+  content: '✦';
+  color: #00c6ff;
+  font-size: 0.9rem;
+  margin-top: 1px;
+}
+
+.milestonesList li:hover {
+  background: rgba(0, 82, 255, 0.03);
+  border-color: rgba(0, 82, 255, 0.1);
+  transform: translateY(-1px);
+}
+
+/* Accordion section for official PDF embed */
+.pdfAccordion {
+  background: linear-gradient(135deg, rgba(0, 82, 255, 0.03) 0%, rgba(18, 19, 23, 0.55) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 24px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.pdfHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.pdfTitle {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.toggleButton {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #94a3b8;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.pdfHeader:hover .toggleButton {
+  background: rgba(0, 82, 255, 0.1);
+  border-color: #0052FF;
+  color: #fff;
+}
+
+.iframeWrapper {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  min-height: 450px;
+  background: rgba(18, 19, 23, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.loader {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  background: #0a0b0d;
+  z-index: 10;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 3px solid rgba(0, 82, 255, 0.1);
+  border-radius: 50%;
+  border-top-color: #0052FF;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loader p {
+  color: #64748b;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@media (max-width: 968px) {
+  .timelineItem {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding-left: 2rem;
+  }
+  .timelineContainer {
+    padding-left: 2rem;
+  }
+  .timelineNode {
+    left: -1.6rem;
+  }
+  .phaseNumber {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+  }
+}

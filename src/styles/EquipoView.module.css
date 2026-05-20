@@ -1,0 +1,321 @@
+.container {
+  padding: 2.5rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  color: #f8fafc;
+}
+
+.ET {
+  font-size: 3.25rem;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  background: linear-gradient(135deg, #0052FF 0%, #00c6ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.introText {
+  font-size: 1.15rem;
+  color: #94a3b8;
+  line-height: 1.7;
+  max-width: 900px;
+}
+
+/* Master Card Container (Unified Brand Theme) */
+.teamSectionCard {
+  background: linear-gradient(135deg, rgba(0, 82, 255, 0.06) 0%, rgba(18, 19, 23, 0.75) 100%);
+  border: 1px solid rgba(0, 82, 255, 0.15);
+  border-radius: 28px;
+  padding: 3rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  width: 100%;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+  backdrop-filter: blur(16px);
+  transition: all 0.3s ease;
+}
+
+.teamSectionCard::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(0, 82, 255, 0.06) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.teamSectionCard:hover {
+  border-color: rgba(0, 82, 255, 0.3);
+  box-shadow: 0 20px 50px rgba(0, 82, 255, 0.1), inset 0 1px 1px rgba(255, 255, 255, 0.08);
+}
+
+/* Card Header Pill */
+.rolePill {
+  align-self: flex-start;
+  background: rgba(30, 32, 37, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.65rem 2.25rem;
+  border-radius: 50px;
+  z-index: 1;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.roleDescription {
+  font-size: 1.05rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+  z-index: 1;
+}
+
+/* Responsibilities (Moderators only) */
+.subPoints {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+  z-index: 1;
+}
+
+.subPointItem {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 1.25rem;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.subPointItem:hover {
+  background: rgba(0, 82, 255, 0.03);
+  border-color: rgba(0, 82, 255, 0.1);
+}
+
+.subPointItem strong {
+  color: #00c6ff;
+  font-size: 1.05rem;
+}
+
+.subPointItem span {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Bullet list for CM functions */
+.bulletList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding-left: 1.5rem;
+  z-index: 1;
+}
+
+.bulletList li {
+  color: #cbd5e1;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Members Section Row */
+.cmMembersRow {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  width: 100%;
+  z-index: 1;
+  gap: 2.5rem;
+  margin-top: 1.5rem;
+}
+
+.cmMemberColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  flex: 1 1 calc(25% - 2.5rem);
+  min-width: 180px;
+}
+
+/* Avatars (Sleek uniform round profiles with base blue hover glows) */
+.cmAvatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  object-fit: cover;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.cmAvatar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0, 82, 255, 0.35);
+  border-color: #0052FF;
+}
+
+/* Dynamic CSS Crops */
+.jesusAvatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  background-image: url('/images/equipo3.png');
+  background-size: 645%;
+  background-position: 28% 41.5%;
+  background-repeat: no-repeat;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.yornayAvatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  background-image: url('/images/equipo4.png');
+  background-size: 645%;
+  background-position: 20% 41.5%;
+  background-repeat: no-repeat;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.harryAvatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  background-image: url('/images/equipo4.png');
+  background-size: 645%;
+  background-position: 50% 41.5%;
+  background-repeat: no-repeat;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.tavAvatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  background-image: url('/images/equipo4.png');
+  background-size: 645%;
+  background-position: 80% 41.5%;
+  background-repeat: no-repeat;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.chellAvatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  background-image: url('/images/equipo5.png');
+  background-size: 645%;
+  background-position: 80.5% 41.5%;
+  background-repeat: no-repeat;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.jesusAvatar:hover, .yornayAvatar:hover, .harryAvatar:hover, .tavAvatar:hover, .chellAvatar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0, 82, 255, 0.35);
+  border-color: #0052FF;
+}
+
+.cmMemberName {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Social links under name */
+.socialLinks {
+  display: flex;
+  gap: 10px;
+  margin-top: 0.25rem;
+}
+
+.socialLink {
+  color: #00c6ff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: color 0.2s;
+}
+
+.socialLink:hover {
+  color: #fff;
+}
+
+.divider {
+  color: rgba(255, 255, 255, 0.25);
+  font-size: 0.85rem;
+}
+
+.cmPeriodText {
+  position: absolute;
+  bottom: 1.25rem;
+  right: 1.75rem;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.35);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  z-index: 1;
+}
+
+.cmPeriodTextIndividual {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #64748b;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-top: -0.15rem;
+}
+
+@media (max-width: 968px) {
+  .cmMemberColumn {
+    flex: 1 1 calc(50% - 2.5rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .subPoints {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .cmMemberColumn {
+    flex: 1 1 100%;
+  }
+  .teamSectionCard {
+    padding: 2rem 1.5rem;
+  }
+}

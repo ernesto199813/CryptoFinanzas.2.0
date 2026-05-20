@@ -1,0 +1,207 @@
+.container {
+  padding: 2.5rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  color: #f8fafc;
+}
+
+.LC {
+  font-size: 3.25rem;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  background: linear-gradient(135deg, #0052FF 0%, #00c6ff 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.introText {
+  font-size: 1.15rem;
+  color: #94a3b8;
+  line-height: 1.7;
+  max-width: 900px;
+}
+
+/* Premium Card Master Style (Coordinated with Team Cards) */
+.telegramSection, .mission, .vision, .values {
+  background: linear-gradient(135deg, rgba(0, 82, 255, 0.06) 0%, rgba(18, 19, 23, 0.75) 100%);
+  border: 1px solid rgba(0, 82, 255, 0.15);
+  border-radius: 28px;
+  padding: 3rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  width: 100%;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.05);
+  overflow: hidden;
+  backdrop-filter: blur(16px);
+  transition: all 0.3s ease;
+}
+
+.telegramSection::before, .mission::before, .vision::before, .values::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(0, 82, 255, 0.06) 0%, transparent 60%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.telegramSection:hover, .mission:hover, .vision:hover, .values:hover {
+  border-color: rgba(0, 82, 255, 0.3);
+  box-shadow: 0 20px 50px rgba(0, 82, 255, 0.1), inset 0 1px 1px rgba(255, 255, 255, 0.08);
+  transform: translateY(-2px);
+}
+
+/* Card Header Pill */
+.rolePill {
+  align-self: flex-start;
+  background: rgba(30, 32, 37, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 0.65rem 2.25rem;
+  border-radius: 50px;
+  z-index: 1;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.titleTelegram h3 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 1;
+}
+
+.titleTelegram h3::after {
+  content: '';
+  flex-grow: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(0, 82, 255, 0.3) 0%, transparent 100%);
+  margin-left: 1rem;
+}
+
+.parrafoTelegram {
+  font-size: 1.05rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+  z-index: 1;
+}
+
+.telegramList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  z-index: 1;
+}
+
+.telegramList li {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 1.25rem;
+  border-radius: 16px;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.telegramList li:hover {
+  background: rgba(0, 82, 255, 0.03);
+  border-color: rgba(0, 82, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.telegramList li strong {
+  color: #00c6ff;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.missionVisionGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  width: 100%;
+  z-index: 1;
+}
+
+.mission h2, .vision h2, .values h2 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.5px;
+  z-index: 1;
+}
+
+.mission p, .vision p {
+  font-size: 1.05rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+  z-index: 1;
+}
+
+.valuesList {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  z-index: 1;
+}
+
+.valuesList li {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  padding: 1.5rem;
+  border-radius: 18px;
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  border-top: 3px solid #0052FF;
+  transition: all 0.3s ease;
+}
+
+.valuesList li:hover {
+  background: rgba(0, 82, 255, 0.03);
+  border-color: rgba(0, 82, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.valuesList li strong {
+  display: block;
+  font-size: 1.1rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+@media (max-width: 968px) {
+  .missionVisionGrid {
+    grid-template-columns: 1fr;
+  }
+  .valuesList {
+    grid-template-columns: 1fr;
+  }
+}
